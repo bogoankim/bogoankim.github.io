@@ -233,10 +233,19 @@ flex: 0 0 auto;
     multimodal behavioral signals and adapt to the people using them. A particular 
     emphasis is placed on preserving human agency in AI-driven processes.
   </p>
-  <p>
+ <p>
     His work has been published in premier HCI venues including CHI and UIST.
-    He studied Statistics at the University of Minnesota, Twin Cities, and received his Ph.D. in Artificial Intelligence from Hanyang University, advised by Prof. Kyungsik Han, supported by the NRF of Korea Ph.D. Fellowship. He was a Jang Young-Sil Postdoctoral Fellow at KAIST.
-  </p>
+    He studied Statistics at the
+    <a href="https://twin-cities.umn.edu/" target="_blank" rel="noopener">University of Minnesota, Twin Cities</a>,
+    and received his Ph.D. in Artificial Intelligence from
+    <a href="https://www.hanyang.ac.kr/" target="_blank" rel="noopener">Hanyang University</a>,
+    where he worked in the
+    <a href="https://hcc.hanyang.ac.kr/" target="_blank" rel="noopener">Human-Centered Computing Lab</a>
+    advised by Prof. Kyungsik Han,
+    supported by the NRF of Korea Ph.D. Fellowship.
+    He was a Jang Young-Sil Postdoctoral Fellow at
+    <a href="https://www.kaist.ac.kr/" target="_blank" rel="noopener">KAIST</a>.
+</p>
   <p>
     For current projects, publications, and openings, visit the
     <a href="https://sites.google.com/view/cbnu-hci">HCI Lab</a>.
