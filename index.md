@@ -244,7 +244,10 @@ flex: 0 0 auto;
     advised by Prof. Kyungsik Han,
     supported by the NRF of Korea Ph.D. Fellowship.
     He was a Jang Young-Sil Postdoctoral Fellow at
-    <a href="https://www.kaist.ac.kr/" target="_blank" rel="noopener">KAIST</a>.
+    <a href="https://www.kaist.ac.kr/" target="_blank" rel="noopener">KAIST</a>,
+    where he worked in the
+    <a href="https://dxd-lab.github.io/" target="_blank" rel="noopener">DxD Lab</a>
+    hosted by Prof. Hwajung Hong and Prof. Uichin Lee.
 </p>
   <p>
     For current projects, publications, and openings, visit the
