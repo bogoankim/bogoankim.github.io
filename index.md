@@ -226,13 +226,19 @@ flex: 0 0 auto;
     Engineering, Chungbuk National University</a>,
     where he leads the <a href="https://sites.google.com/view/cbnu-hci">HCI Lab</a>.
   </p>
-  <p>
-    His research spans human-AI interaction, computing for well-being, embodied 
-    interaction in XR, and behavioral sensing. He designs and empirically evaluates 
-    AI-infused systems, from LLM-powered tools to VR-based interventions, that read 
-    multimodal behavioral signals and adapt to the people using them. A particular 
-    emphasis is placed on preserving human agency in AI-driven processes.
-  </p>
+ <p>
+    He is an HCI researcher working at the intersection of
+    <strong>human behavior and AI</strong>.
+    His work asks how AI systems can understand people
+    and work with them, rather than simply for them.
+    Drawing on multimodal behavioral and physiological signals,
+    he designs and empirically evaluates AI-infused systems
+    across human-AI interaction, computing for well-being,
+    embodied interaction in XR, and behavioral sensing &amp; modeling.
+    Across these areas, a common emphasis is
+    <strong>preserving human agency</strong>
+    as AI takes on a larger role in how people work, learn, and care for themselves.
+</p>
  <p>
     His work has been published in premier HCI venues including CHI and UIST.
     He studied Statistics at the
